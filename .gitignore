@@ -1,0 +1,21 @@
+build/
+*.elf
+*.eep
+*.map
+*.o
+*.d
+*.with_bootloader.hex
+*.with_bootloader.bin
+.DS_Store
+
+# Sanitization & build artifact guards
+dist/
+.cache/
+*.deb
+*.bak
+*-wal
+*-shm
+.env
+*.env
+.local_api_token
+.bob_api_token
